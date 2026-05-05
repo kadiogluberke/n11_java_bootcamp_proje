@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: auth-service
+  profiles:
+    active: native
+  cloud:
+    config:
+      discovery:
+        enabled: true
+        service-id: config-server
+      fail-fast: true
+      username: configUser
+      password: config123
